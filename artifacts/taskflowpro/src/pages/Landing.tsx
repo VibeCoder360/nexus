@@ -90,7 +90,7 @@ export default function LandingPage() {
             <div className="absolute inset-0 bg-gradient-to-t from-background/20 to-transparent z-10 pointer-events-none"></div>
             <img 
               src={heroMockup} 
-              alt="TaskFlowPro Kanban Board Interface" 
+              alt="Nexus Kanban Board Interface" 
               className="w-full h-auto object-cover"
             />
           </motion.div>
@@ -154,7 +154,7 @@ export default function LandingPage() {
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Scale your team with embedded intelligence.</h2>
               <p className="text-lg text-muted-foreground mb-8">
-                TaskFlowPro isn't just a tracking tool—it's an active participant in your workflow. Deploy specialized AI agents to automate the operational overhead.
+                Nexus isn't just a tracking tool—it's an active participant in your workflow. Deploy specialized AI agents to automate the operational overhead.
               </p>
               
               <div className="space-y-6">

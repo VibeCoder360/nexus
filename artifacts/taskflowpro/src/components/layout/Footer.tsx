@@ -9,8 +9,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <img src={`${basePath}/logo.svg`} alt="TaskFlowPro Logo" className="h-6 w-6 grayscale opacity-80" />
-              <span className="font-bold tracking-tight">TaskFlowPro</span>
+              <img src={`${basePath}/logo.svg`} alt="Nexus Logo" className="h-6 w-6 grayscale opacity-80" />
+              <span className="font-bold tracking-tight">Nexus</span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs">
               Precision task and project management for serious teams. Secure, encrypted, and AI-enabled.
@@ -48,7 +48,7 @@ export function Footer() {
         </div>
         
         <div className="mt-12 pt-8 border-t flex flex-col md:flex-row items-center justify-between text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} TaskFlowPro Inc. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Nexus Inc. All rights reserved.</p>
           <div className="flex items-center gap-4 mt-4 md:mt-0">
             <span className="cursor-pointer hover:text-foreground transition-colors">X (Twitter)</span>
             <span className="cursor-pointer hover:text-foreground transition-colors">GitHub</span>

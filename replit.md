@@ -1,4 +1,7 @@
-# TaskFlowPro
+# Nexus
+
+(Internal workspace package names still use `taskflowpro` for path stability; the user-facing brand is Nexus.)
+
 
 A polished, secure SaaS landing page for a task & project management platform with private Kanban boards, customizable AI agents (Openclaw, Hermes), Clerk authentication, and Stripe-powered monthly subscriptions.
 
