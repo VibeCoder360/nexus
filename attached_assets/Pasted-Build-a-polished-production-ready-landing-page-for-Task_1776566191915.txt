@@ -1,0 +1,121 @@
+Build a polished, production-ready landing page for TaskFlowPro that helps clients log in to their personal or organization account and understand the product before signing in. The site should be modern, trustworthy, fast, mobile-first, and conversion-focused.
+
+Project goal
+Create the public-facing website for TaskFlowPro, a secure task and project management platform where subscribers can log in to access their Projects and Kanban boards. The landing page should clearly explain the product, highlight the free base version, and promote paid subscription packages that let users “hire” an openclaw or Hermes agent with customization options.
+
+What to build
+A premium landing page with a strong hero section, product value proposition, and clear login CTA.
+
+Sections for:
+
+Product overview
+
+How it works
+
+Features
+
+Subscription tiers
+
+Security and privacy
+
+FAQ
+
+Footer
+
+Prominent buttons for:
+
+Log in
+
+Get started free
+
+View plans
+
+A clean visual style that feels secure, intelligent, and enterprise-ready.
+
+Responsive design for mobile, tablet, and desktop.
+
+Smooth scrolling and subtle motion, but nothing distracting.
+
+Copy that emphasizes:
+
+Task and project management
+
+Kanban boards
+
+Personal and organization accounts
+
+Free base version
+
+Subscription-based agent hiring
+
+Private, encrypted, customizable model support
+
+Design direction
+Use a modern SaaS aesthetic.
+
+Make it feel private, secure, and high-trust.
+
+Use a refined dark or neutral palette with one strong accent color.
+
+Include polished cards, icons, and strong spacing.
+
+Avoid clutter, gimmicks, or overly futuristic visuals.
+
+Keep the experience simple and easy to scan.
+
+Functional requirements
+Build the site as a real working page, not a mockup.
+
+Include placeholders or configurable links for login, pricing, and signup actions.
+
+Make the CTA hierarchy obvious.
+
+Ensure accessibility best practices: semantic HTML, readable contrast, keyboard-friendly navigation, and clear focus states.
+
+Optimize for fast load and clean code.
+
+Product messaging
+Use original marketing copy that communicates:
+
+TaskFlowPro helps teams and individuals organize projects in one place.
+
+Free base access is available.
+
+Paid plans unlock agent-based assistance.
+
+Users can customize an openclaw or Hermes agent for their workflow.
+
+Data is fully private and encrypted.
+
+Customized models are supported.
+
+Important constraints
+Do not make the page feel generic.
+
+Do not add unnecessary features beyond the landing page.
+
+Do not hardcode any sensitive real credentials or backend secrets.
+
+Keep the code organized and easy to extend later into a full app.
+
+If any product detail is ambiguous, make a sensible SaaS default and continue without asking unless absolutely necessary.
+
+Execution style
+Work autonomously in small, correct steps:
+
+First plan the structure.
+
+Build the landing page.
+
+Refine styling and responsiveness.
+
+Verify key interactions and polish the copy.
+
+Summarize what you changed and mention any assumptions.
+
+Output
+Return the full implemented website with clear file changes and any notes about assumptions or next steps.
+
+
+
+Before coding, create a concise implementation plan with the page structure, component list, and any assumptions. Then build the site in stages, checking your own work as you go.
