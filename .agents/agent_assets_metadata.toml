@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "3ukEORGSPd72_C_lczo3v"
+uri = "file://artifacts/taskflowpro/src/assets/hero-mockup.png"
+type = "image"
+title = "Hero Kanban Board Mockup"
+
+[[generated]]
+id = "v8hIneDsMosqWErD1BYVw"
+uri = "file://artifacts/taskflowpro/src/assets/agent-workspace.png"
+type = "image"
+title = "AI Agent Workspace"

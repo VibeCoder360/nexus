@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "TaskFlowPro"
+version = "1.0.0"
+id = "artifacts/taskflowpro"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22104
+
+[services.development]
+run = "pnpm --filter @workspace/taskflowpro run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/taskflowpro", "run", "build" ]
+publicDir = "artifacts/taskflowpro/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22104"
+BASE_PATH = "/"
